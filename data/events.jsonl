@@ -1,0 +1,105 @@
+{"ts": "2026-10-06T19:17:50.504+00:00", "event": "metric", "trace_id": "pipeline-20261007031750-b7fc04", "name": "dq_pass", "value": 13}
+{"ts": "2026-10-06T19:18:10.052+00:00", "event": "metric", "trace_id": "pipeline-20261007031809-4d105d", "name": "dq_pass", "value": 13}
+{"ts": "2026-10-06T19:21:13.050+00:00", "event": "metric", "trace_id": "pipeline-20261007032112-919b9d", "name": "dq_pass", "value": 13}
+{"ts": "2026-10-06T19:21:14.242+00:00", "event": "metric", "trace_id": "pipeline-20261007032112-919b9d", "name": "effective_bets", "value": 9.14}
+{"ts": "2026-10-06T19:21:14.355+00:00", "event": "metric", "trace_id": "pipeline-20261007032112-919b9d", "name": "equal_weight.final_nav", "value": 11266.073032}
+{"ts": "2026-10-06T19:21:14.739+00:00", "event": "metric", "trace_id": "pipeline-20261007032112-919b9d", "name": "minvol.final_nav", "value": 10000.0}
+{"ts": "2026-10-06T19:21:14.836+00:00", "event": "metric", "trace_id": "pipeline-20261007032112-919b9d", "name": "multifactor.final_nav", "value": 10000.0}
+{"ts": "2026-10-06T19:21:14.975+00:00", "event": "notify", "trace_id": "pipeline-20261007032112-919b9d", "ok": true, "channel": "stdout", "detail": "stdout"}
+{"ts": "2026-10-06T19:21:14.976+00:00", "event": "metric", "trace_id": "pipeline-20261007032112-919b9d", "name": "pipeline_done", "value": 1}
+{"ts": "2026-10-06T19:23:32.344+00:00", "event": "metric", "trace_id": "pipeline-20261007032332-0c01a9", "name": "dq_pass", "value": 13}
+{"ts": "2026-10-06T19:23:33.547+00:00", "event": "metric", "trace_id": "pipeline-20261007032332-0c01a9", "name": "effective_bets", "value": 9.14}
+{"ts": "2026-10-06T19:23:33.661+00:00", "event": "metric", "trace_id": "pipeline-20261007032332-0c01a9", "name": "equal_weight.final_nav", "value": 11399.035700999999}
+{"ts": "2026-10-06T19:23:34.017+00:00", "event": "metric", "trace_id": "pipeline-20261007032332-0c01a9", "name": "minvol.final_nav", "value": 19134.15574}
+{"ts": "2026-10-06T19:23:34.111+00:00", "event": "metric", "trace_id": "pipeline-20261007032332-0c01a9", "name": "multifactor.final_nav", "value": 10000.0}
+{"ts": "2026-10-06T19:23:34.248+00:00", "event": "notify", "trace_id": "pipeline-20261007032332-0c01a9", "ok": true, "channel": "stdout", "detail": "stdout"}
+{"ts": "2026-10-06T19:23:34.249+00:00", "event": "metric", "trace_id": "pipeline-20261007032332-0c01a9", "name": "pipeline_done", "value": 1}
+{"ts": "2026-10-06T19:32:09.244+00:00", "event": "metric", "trace_id": "pipeline-20261007033209-c80bc4", "name": "dq_pass", "value": 13}
+{"ts": "2026-10-06T19:32:10.419+00:00", "event": "metric", "trace_id": "pipeline-20261007033209-c80bc4", "name": "effective_bets", "value": 7.82}
+{"ts": "2026-10-06T19:32:10.541+00:00", "event": "metric", "trace_id": "pipeline-20261007033209-c80bc4", "name": "equal_weight.final_nav", "value": 11399.035700999995}
+{"ts": "2026-10-06T19:32:10.912+00:00", "event": "metric", "trace_id": "pipeline-20261007033209-c80bc4", "name": "minvol.final_nav", "value": 19512.396282633206}
+{"ts": "2026-10-06T19:32:11.010+00:00", "event": "metric", "trace_id": "pipeline-20261007033209-c80bc4", "name": "multifactor.final_nav", "value": 10000.0}
+{"ts": "2026-10-06T19:32:11.151+00:00", "event": "notify", "trace_id": "pipeline-20261007033209-c80bc4", "ok": true, "channel": "stdout", "detail": "stdout"}
+{"ts": "2026-10-06T19:32:11.151+00:00", "event": "metric", "trace_id": "pipeline-20261007033209-c80bc4", "name": "pipeline_done", "value": 1}
+{"ts": "2026-10-06T19:34:19.547+00:00", "event": "metric", "trace_id": "pipeline-20261007033419-602cea", "name": "dq_pass", "value": 13}
+{"ts": "2026-10-06T19:34:44.434+00:00", "event": "metric", "trace_id": "pipeline-20261007033419-602cea", "name": "effective_bets", "value": 6.89}
+{"ts": "2026-10-06T19:34:44.553+00:00", "event": "metric", "trace_id": "pipeline-20261007033419-602cea", "name": "equal_weight.final_nav", "value": 11399.035700999999}
+{"ts": "2026-10-06T19:34:44.939+00:00", "event": "metric", "trace_id": "pipeline-20261007033419-602cea", "name": "minvol.final_nav", "value": 19512.396282633206}
+{"ts": "2026-10-06T19:34:45.048+00:00", "event": "metric", "trace_id": "pipeline-20261007033419-602cea", "name": "multifactor.final_nav", "value": 10000.0}
+{"ts": "2026-10-06T19:34:45.192+00:00", "event": "notify", "trace_id": "pipeline-20261007033419-602cea", "ok": true, "channel": "stdout", "detail": "stdout"}
+{"ts": "2026-10-06T19:34:45.193+00:00", "event": "metric", "trace_id": "pipeline-20261007033419-602cea", "name": "pipeline_done", "value": 1}
+{"ts": "2026-10-06T19:46:38.727+00:00", "event": "metric", "trace_id": "pipeline-20261007034638-6b2d7f", "name": "dq_pass", "value": 13}
+{"ts": "2026-10-06T19:47:03.240+00:00", "event": "metric", "trace_id": "pipeline-20261007034638-6b2d7f", "name": "effective_bets", "value": 6.89}
+{"ts": "2026-10-06T19:47:03.354+00:00", "event": "metric", "trace_id": "pipeline-20261007034638-6b2d7f", "name": "equal_weight.final_nav", "value": 11399.035700999999}
+{"ts": "2026-10-06T19:47:03.719+00:00", "event": "metric", "trace_id": "pipeline-20261007034638-6b2d7f", "name": "minvol.final_nav", "value": 19512.396282633206}
+{"ts": "2026-10-06T19:47:03.855+00:00", "event": "notify", "trace_id": "pipeline-20261007034638-6b2d7f", "ok": true, "channel": "stdout", "detail": "stdout"}
+{"ts": "2026-10-06T19:47:03.856+00:00", "event": "metric", "trace_id": "pipeline-20261007034638-6b2d7f", "name": "pipeline_done", "value": 1}
+{"ts": "2026-10-06T20:03:10.935+00:00", "event": "metric", "trace_id": "pipeline-20261007040310-a4de3e", "name": "dq_pass", "value": 12}
+{"ts": "2026-10-06T20:03:29.943+00:00", "event": "metric", "trace_id": "pipeline-20261007040310-a4de3e", "name": "effective_bets", "value": 6.94}
+{"ts": "2026-10-06T20:03:30.083+00:00", "event": "metric", "trace_id": "pipeline-20261007040310-a4de3e", "name": "equal_weight.final_nav", "value": 10579.867691}
+{"ts": "2026-10-06T20:03:30.483+00:00", "event": "metric", "trace_id": "pipeline-20261007040310-a4de3e", "name": "minvol.final_nav", "value": 18852.764179265603}
+{"ts": "2026-10-06T20:03:30.660+00:00", "event": "notify", "trace_id": "pipeline-20261007040310-a4de3e", "ok": true, "channel": "stdout", "detail": "stdout"}
+{"ts": "2026-10-06T20:03:30.660+00:00", "event": "metric", "trace_id": "pipeline-20261007040310-a4de3e", "name": "pipeline_done", "value": 1}
+{"ts": "2026-10-06T20:04:33.833+00:00", "event": "metric", "trace_id": "pipeline-20261007040433-e94118", "name": "dq_pass", "value": 12}
+{"ts": "2026-10-06T20:04:52.092+00:00", "event": "metric", "trace_id": "pipeline-20261007040433-e94118", "name": "effective_bets", "value": 6.94}
+{"ts": "2026-10-06T20:04:52.231+00:00", "event": "metric", "trace_id": "pipeline-20261007040433-e94118", "name": "equal_weight.final_nav", "value": 10579.867691}
+{"ts": "2026-10-06T20:04:52.611+00:00", "event": "metric", "trace_id": "pipeline-20261007040433-e94118", "name": "minvol.final_nav", "value": 18852.764179265603}
+{"ts": "2026-10-06T20:04:52.775+00:00", "event": "notify", "trace_id": "pipeline-20261007040433-e94118", "ok": true, "channel": "stdout", "detail": "stdout"}
+{"ts": "2026-10-06T20:04:52.776+00:00", "event": "metric", "trace_id": "pipeline-20261007040433-e94118", "name": "pipeline_done", "value": 1}
+{"ts": "2026-10-06T20:04:56.903+00:00", "event": "metric", "trace_id": "pipeline-20261007040456-229aa0", "name": "dq_pass", "value": 12}
+{"ts": "2026-10-06T20:05:16.323+00:00", "event": "metric", "trace_id": "pipeline-20261007040456-229aa0", "name": "effective_bets", "value": 6.94}
+{"ts": "2026-10-06T20:05:16.460+00:00", "event": "metric", "trace_id": "pipeline-20261007040456-229aa0", "name": "equal_weight.final_nav", "value": 9795.845455}
+{"ts": "2026-10-06T20:05:16.819+00:00", "event": "metric", "trace_id": "pipeline-20261007040456-229aa0", "name": "minvol.final_nav", "value": 11529.306796000003}
+{"ts": "2026-10-06T20:05:16.982+00:00", "event": "notify", "trace_id": "pipeline-20261007040456-229aa0", "ok": true, "channel": "stdout", "detail": "stdout"}
+{"ts": "2026-10-06T20:05:16.983+00:00", "event": "metric", "trace_id": "pipeline-20261007040456-229aa0", "name": "pipeline_done", "value": 1}
+{"ts": "2026-10-06T20:05:42.586+00:00", "event": "metric", "trace_id": "pipeline-20261007040542-efef7c", "name": "dq_pass", "value": 12}
+{"ts": "2026-10-06T20:06:00.050+00:00", "event": "metric", "trace_id": "pipeline-20261007040542-efef7c", "name": "effective_bets", "value": 6.94}
+{"ts": "2026-10-06T20:06:00.179+00:00", "event": "metric", "trace_id": "pipeline-20261007040542-efef7c", "name": "equal_weight.final_nav", "value": 10579.867691}
+{"ts": "2026-10-06T20:06:00.570+00:00", "event": "metric", "trace_id": "pipeline-20261007040542-efef7c", "name": "minvol.final_nav", "value": 18852.764179265603}
+{"ts": "2026-10-06T20:06:00.740+00:00", "event": "notify", "trace_id": "pipeline-20261007040542-efef7c", "ok": true, "channel": "stdout", "detail": "stdout"}
+{"ts": "2026-10-06T20:06:00.741+00:00", "event": "metric", "trace_id": "pipeline-20261007040542-efef7c", "name": "pipeline_done", "value": 1}
+{"ts": "2026-10-06T20:06:00.813+00:00", "event": "metric", "trace_id": "pipeline-20261007040600-2472c4", "name": "dq_pass", "value": 12}
+{"ts": "2026-10-06T20:06:19.814+00:00", "event": "metric", "trace_id": "pipeline-20261007040600-2472c4", "name": "effective_bets", "value": 6.94}
+{"ts": "2026-10-06T20:06:19.942+00:00", "event": "metric", "trace_id": "pipeline-20261007040600-2472c4", "name": "equal_weight.final_nav", "value": 9795.845455}
+{"ts": "2026-10-06T20:06:20.332+00:00", "event": "metric", "trace_id": "pipeline-20261007040600-2472c4", "name": "minvol.final_nav", "value": 11529.306796000003}
+{"ts": "2026-10-06T20:06:21.375+00:00", "event": "notify", "trace_id": "pipeline-20261007040600-2472c4", "ok": true, "channel": "stdout", "detail": "stdout"}
+{"ts": "2026-10-06T20:06:21.376+00:00", "event": "metric", "trace_id": "pipeline-20261007040600-2472c4", "name": "pipeline_done", "value": 1}
+{"ts": "2026-10-07T05:55:15.930+00:00", "event": "metric", "trace_id": "pipeline-20261007135432-ef3d94", "name": "dq_pass", "value": 37}
+{"ts": "2026-10-07T05:55:32.432+00:00", "event": "metric", "trace_id": "pipeline-20261007135432-ef3d94", "name": "effective_bets", "value": 7.24}
+{"ts": "2026-10-07T05:55:32.644+00:00", "event": "metric", "trace_id": "pipeline-20261007135432-ef3d94", "name": "equal_weight.final_nav", "value": 10045.11273400001}
+{"ts": "2026-10-07T05:55:33.721+00:00", "event": "metric", "trace_id": "pipeline-20261007135432-ef3d94", "name": "minvol.final_nav", "value": 10000.0}
+{"ts": "2026-10-07T05:55:34.141+00:00", "event": "notify", "trace_id": "pipeline-20261007135432-ef3d94", "ok": true, "channel": "stdout", "detail": "stdout"}
+{"ts": "2026-10-07T05:55:34.141+00:00", "event": "metric", "trace_id": "pipeline-20261007135432-ef3d94", "name": "pipeline_done", "value": 1}
+{"ts": "2026-10-07T05:57:54.921+00:00", "event": "metric", "trace_id": "pipeline-20261007135754-0eb6d3", "name": "dq_pass", "value": 37}
+{"ts": "2026-10-07T05:58:21.448+00:00", "event": "metric", "trace_id": "pipeline-20261007135754-0eb6d3", "name": "effective_bets", "value": 7.56}
+{"ts": "2026-10-07T05:58:21.704+00:00", "event": "metric", "trace_id": "pipeline-20261007135754-0eb6d3", "name": "equal_weight.final_nav", "value": 108103.95218700002}
+{"ts": "2026-10-07T05:58:22.745+00:00", "event": "metric", "trace_id": "pipeline-20261007135754-0eb6d3", "name": "minvol.final_nav", "value": 97492.47346198175}
+{"ts": "2026-10-07T05:58:23.164+00:00", "event": "notify", "trace_id": "pipeline-20261007135754-0eb6d3", "ok": true, "channel": "stdout", "detail": "stdout"}
+{"ts": "2026-10-07T05:58:23.164+00:00", "event": "metric", "trace_id": "pipeline-20261007135754-0eb6d3", "name": "pipeline_done", "value": 1}
+{"ts": "2026-10-07T05:59:38.105+00:00", "event": "metric", "trace_id": "pipeline-20261007135937-4a8125", "name": "dq_pass", "value": 37}
+{"ts": "2026-10-07T06:00:04.996+00:00", "event": "metric", "trace_id": "pipeline-20261007135937-4a8125", "name": "effective_bets", "value": 7.56}
+{"ts": "2026-10-07T06:00:05.286+00:00", "event": "metric", "trace_id": "pipeline-20261007135937-4a8125", "name": "equal_weight.final_nav", "value": 108103.95218700002}
+{"ts": "2026-10-07T06:00:06.368+00:00", "event": "metric", "trace_id": "pipeline-20261007135937-4a8125", "name": "minvol.final_nav", "value": 97492.47346198175}
+{"ts": "2026-10-07T06:00:06.787+00:00", "event": "notify", "trace_id": "pipeline-20261007135937-4a8125", "ok": true, "channel": "stdout", "detail": "stdout"}
+{"ts": "2026-10-07T06:00:06.788+00:00", "event": "metric", "trace_id": "pipeline-20261007135937-4a8125", "name": "pipeline_done", "value": 1}
+{"ts": "2026-10-07T06:00:58.012+00:00", "event": "metric", "trace_id": "pipeline-20261007140057-9cdac6", "name": "dq_pass", "value": 37}
+{"ts": "2026-10-07T06:01:24.936+00:00", "event": "metric", "trace_id": "pipeline-20261007140057-9cdac6", "name": "effective_bets", "value": 7.56}
+{"ts": "2026-10-07T06:01:25.198+00:00", "event": "metric", "trace_id": "pipeline-20261007140057-9cdac6", "name": "equal_weight.final_nav", "value": 108103.952187}
+{"ts": "2026-10-07T06:01:26.257+00:00", "event": "metric", "trace_id": "pipeline-20261007140057-9cdac6", "name": "minvol.final_nav", "value": 97492.47346198173}
+{"ts": "2026-10-07T06:01:26.515+00:00", "event": "metric", "trace_id": "pipeline-20261007140057-9cdac6", "name": "cross_section.final_nav", "value": 40485.07574683284}
+{"ts": "2026-10-07T06:01:26.902+00:00", "event": "notify", "trace_id": "pipeline-20261007140057-9cdac6", "ok": true, "channel": "stdout", "detail": "stdout"}
+{"ts": "2026-10-07T06:01:26.903+00:00", "event": "metric", "trace_id": "pipeline-20261007140057-9cdac6", "name": "pipeline_done", "value": 1}
+{"ts": "2026-10-21T16:02:48.345+00:00", "event": "metric", "trace_id": "pipeline-20261022000247-655dea", "name": "dq_pass", "value": 37}
+{"ts": "2026-10-21T16:03:14.869+00:00", "event": "metric", "trace_id": "pipeline-20261022000247-655dea", "name": "effective_bets", "value": 7.56}
+{"ts": "2026-10-21T16:03:15.127+00:00", "event": "metric", "trace_id": "pipeline-20261022000247-655dea", "name": "equal_weight.final_nav", "value": 108103.95218700002}
+{"ts": "2026-10-21T16:03:16.177+00:00", "event": "metric", "trace_id": "pipeline-20261022000247-655dea", "name": "minvol.final_nav", "value": 97492.47346198175}
+{"ts": "2026-10-21T16:03:16.469+00:00", "event": "metric", "trace_id": "pipeline-20261022000247-655dea", "name": "cross_section.final_nav", "value": 40631.578577249136}
+{"ts": "2026-10-21T16:03:16.859+00:00", "event": "notify", "trace_id": "pipeline-20261022000247-655dea", "ok": true, "channel": "stdout", "detail": "stdout"}
+{"ts": "2026-10-21T16:03:16.860+00:00", "event": "metric", "trace_id": "pipeline-20261022000247-655dea", "name": "pipeline_done", "value": 1}
+{"ts": "2026-10-21T16:03:27.558+00:00", "event": "metric", "trace_id": "pipeline-20261022000327-8a1b42", "name": "dq_pass", "value": 37}
+{"ts": "2026-10-21T16:03:53.747+00:00", "event": "metric", "trace_id": "pipeline-20261022000327-8a1b42", "name": "effective_bets", "value": 7.56}
+{"ts": "2026-10-21T16:03:54.007+00:00", "event": "metric", "trace_id": "pipeline-20261022000327-8a1b42", "name": "equal_weight.final_nav", "value": 108103.95218700002}
+{"ts": "2026-10-21T16:03:55.052+00:00", "event": "metric", "trace_id": "pipeline-20261022000327-8a1b42", "name": "minvol.final_nav", "value": 97492.47346198175}
+{"ts": "2026-10-21T16:03:55.305+00:00", "event": "metric", "trace_id": "pipeline-20261022000327-8a1b42", "name": "cross_section.final_nav", "value": 40335.02940826224}
+{"ts": "2026-10-21T16:03:55.690+00:00", "event": "notify", "trace_id": "pipeline-20261022000327-8a1b42", "ok": true, "channel": "stdout", "detail": "stdout"}
+{"ts": "2026-10-21T16:03:55.692+00:00", "event": "metric", "trace_id": "pipeline-20261022000327-8a1b42", "name": "pipeline_done", "value": 1}

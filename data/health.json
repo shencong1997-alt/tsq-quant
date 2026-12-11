@@ -1,0 +1,47 @@
+{
+  "eastmoney": {
+    "ok": 0,
+    "fail": 3,
+    "consec_fail": 3,
+    "last_ok": null,
+    "last_fail": "2026-10-06T18:16:47+00:00",
+    "ema_ms": 0.0,
+    "last_note": "RemoteDisconnected: Remote end closed connection without response"
+  },
+  "tencent": {
+    "ok": 67,
+    "fail": 0,
+    "consec_fail": 0,
+    "last_ok": "2026-10-07T05:55:14+00:00",
+    "last_fail": null,
+    "ema_ms": 157.9,
+    "last_note": ""
+  },
+  "sina": {
+    "ok": 1,
+    "fail": 0,
+    "consec_fail": 0,
+    "last_ok": "2026-10-06T18:16:45+00:00",
+    "last_fail": null,
+    "ema_ms": 317.3,
+    "last_note": ""
+  },
+  "akshare": {
+    "ok": 0,
+    "fail": 3,
+    "consec_fail": 3,
+    "last_ok": null,
+    "last_fail": "2026-10-06T18:16:50+00:00",
+    "ema_ms": 0.0,
+    "last_note": "ProxyError: HTTPSConnectionPool(host='push2his.eastmoney.com', port=443): Max retries exceeded with url: /api/qt/stock/kline/get?fields1=f1%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61%2Cf116&ut=7eea3edcaed734bea9cbfc24409ed989&klt=101&fqt=2&beg=20150101&end=20500101&secid=1.510050 (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection without response')))"
+  },
+  "baostock": {
+    "ok": 0,
+    "fail": 3,
+    "consec_fail": 3,
+    "last_ok": null,
+    "last_fail": "2026-10-06T18:16:50+00:00",
+    "ema_ms": 0.0,
+    "last_note": "空结果"
+  }
+}

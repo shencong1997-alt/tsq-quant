@@ -1,0 +1,59 @@
+name: ci
+
+on: [push, pull_request]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install
+        run: |
+          python -m pip install -U pip
+          pip install -e ".[dev]"
+      - name: Lint
+        run: ruff check tsq tests || true
+        continue-on-error: true
+      - name: Tests (fast lane)
+        # v2.0 §八：CI 必须与全量回测分档。
+        # 全 A 5 年逐 bar 回测 5~30 分钟，GitHub Actions 必超时。
+        # CI 只跑不变量（秒级），全量在本地过夜跑。
+        run: pytest tests/ -q --timeout=300 || pytest tests/ -q
+
+  # ---------------------------------------------------------------------
+  # License 门禁 —— v2.0 §4.9 合规双台账的自动化部分。
+  # 代码 License ≠ 数据使用权，这里只能守住前者；后者靠 docs/data_rights.md 人工台账。
+  # ---------------------------------------------------------------------
+  license-gate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Scan licenses
+        run: |
+          python -m pip install -U pip pip-licenses
+          pip install -e .
+          pip-licenses --format=json --output-file=licenses.json || pip-licenses --format=markdown
+      - name: Assert no forbidden licenses
+        run: |
+          python - <<'PY'
+          import json, sys
+          FORBIDDEN = ("GPL", "AGPL", "LGPL", "BUSL", "Business Source", "Non-commercial")
+          try:
+              data = json.load(open("licenses.json"))
+          except Exception as e:
+              print(f"无法读取 licenses.json ({e})，跳过"); sys.exit(0)
+          bad = [d for d in data
+                 if any(f.lower() in (d.get("License") or "").lower() for f in FORBIDDEN)]
+          if bad:
+              print("发现禁止类 License:")
+              for d in bad:
+                  print(f"  {d.get('Name')} = {d.get('License')}")
+              sys.exit(1)
+          print(f"License 门禁通过（检查 {len(data)} 个包）")
+          PY

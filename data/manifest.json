@@ -1,0 +1,338 @@
+{
+  "sh510300": {
+    "source": "tencent",
+    "rows": 800,
+    "dropped": 0,
+    "hash": "fd5b76ab16ae0036",
+    "updated": "2026-10-07T05:54:33+00:00",
+    "last_bar": "2026-09-30"
+  },
+  "sh510500": {
+    "source": "tencent",
+    "rows": 800,
+    "dropped": 0,
+    "hash": "fe96f53d41529d56",
+    "updated": "2026-10-07T05:54:34+00:00",
+    "last_bar": "2026-09-30"
+  },
+  "sz159915": {
+    "source": "tencent",
+    "rows": 800,
+    "dropped": 0,
+    "hash": "e538d83546a2125a",
+    "updated": "2026-10-07T05:54:36+00:00",
+    "last_bar": "2026-09-30"
+  },
+  "sh588000": {
+    "source": "tencent",
+    "rows": 800,
+    "dropped": 0,
+    "hash": "fe5ebfb2f72304da",
+    "updated": "2026-10-07T05:54:37+00:00",
+    "last_bar": "2026-09-30"
+  },
+  "sh510050": {
+    "source": "tencent",
+    "rows": 800,
+    "dropped": 0,
+    "hash": "bba9df6d969cb413",
+    "updated": "2026-10-07T05:54:35+00:00",
+    "last_bar": "2026-09-30"
+  },
+  "sh512480": {
+    "source": "tencent",
+    "rows": 800,
+    "dropped": 0,
+    "hash": "0d72671867df62d2",
+    "updated": "2026-10-07T05:54:42+00:00",
+    "last_bar": "2026-09-30"
+  },
+  "sh512880": {
+    "source": "tencent",
+    "rows": 800,
+    "dropped": 0,
+    "hash": "3dec8e60133ba2c7",
+    "updated": "2026-10-07T05:54:43+00:00",
+    "last_bar": "2026-09-30"
+  },
+  "sh512170": {
+    "source": "tencent",
+    "rows": 800,
+    "dropped": 0,
+    "hash": "9433e393c3fe268c",
+    "updated": "2026-10-07T05:54:44+00:00",
+    "last_bar": "2026-09-30"
+  },
+  "sh512690": {
+    "source": "tencent",
+    "rows": 800,
+    "dropped": 0,
+    "hash": "7dbc7fa0a98aba40",
+    "updated": "2026-10-07T05:54:45+00:00",
+    "last_bar": "2026-09-30"
+  },
+  "sh515790": {
+    "source": "tencent",
+    "rows": 800,
+    "dropped": 0,
+    "hash": "b1e5ded882ead020",
+    "updated": "2026-10-07T05:54:46+00:00",
+    "last_bar": "2026-09-30"
+  },
+  "sh518880": {
+    "source": "tencent",
+    "rows": 800,
+    "dropped": 0,
+    "hash": "ac4d4ea88ba6f3a4",
+    "updated": "2026-10-07T05:55:02+00:00",
+    "last_bar": "2026-09-30"
+  },
+  "sh513100": {
+    "source": "tencent",
+    "rows": 800,
+    "dropped": 0,
+    "hash": "760aafddfdc08271",
+    "updated": "2026-10-07T05:55:07+00:00",
+    "last_bar": "2026-09-30"
+  },
+  "sh511990": {
+    "source": "tencent",
+    "rows": 800,
+    "dropped": 0,
+    "hash": "b929994fd6ba5217",
+    "updated": "2026-10-07T05:55:15+00:00",
+    "last_bar": "2026-09-30"
+  },
+  "sz159901": {
+    "source": "tencent",
+    "rows": 800,
+    "dropped": 0,
+    "hash": "65e24094ff2451c2",
+    "updated": "2026-10-07T05:54:38+00:00",
+    "last_bar": "2026-09-30"
+  },
+  "sh510880": {
+    "source": "tencent",
+    "rows": 800,
+    "dropped": 0,
+    "hash": "b6259bb21309bb0a",
+    "updated": "2026-10-07T05:54:39+00:00",
+    "last_bar": "2026-09-30"
+  },
+  "sh512100": {
+    "source": "tencent",
+    "rows": 800,
+    "dropped": 0,
+    "hash": "2f1965ba1baff914",
+    "updated": "2026-10-07T05:54:40+00:00",
+    "last_bar": "2026-09-30"
+  },
+  "sh515800": {
+    "source": "tencent",
+    "rows": 800,
+    "dropped": 0,
+    "hash": "bba233aa562daf68",
+    "updated": "2026-10-07T05:54:41+00:00",
+    "last_bar": "2026-09-30"
+  },
+  "sh512660": {
+    "source": "tencent",
+    "rows": 800,
+    "dropped": 0,
+    "hash": "6bd77de9938b2d1b",
+    "updated": "2026-10-07T05:54:47+00:00",
+    "last_bar": "2026-09-30"
+  },
+  "sh512800": {
+    "source": "tencent",
+    "rows": 800,
+    "dropped": 0,
+    "hash": "eb91685688566431",
+    "updated": "2026-10-07T05:54:48+00:00",
+    "last_bar": "2026-09-30"
+  },
+  "sh515030": {
+    "source": "tencent",
+    "rows": 800,
+    "dropped": 0,
+    "hash": "92d074a63e0f9a2f",
+    "updated": "2026-10-07T05:54:49+00:00",
+    "last_bar": "2026-09-30"
+  },
+  "sh512010": {
+    "source": "tencent",
+    "rows": 800,
+    "dropped": 0,
+    "hash": "a611130049c7a4a8",
+    "updated": "2026-10-07T05:54:50+00:00",
+    "last_bar": "2026-09-30"
+  },
+  "sz159928": {
+    "source": "tencent",
+    "rows": 800,
+    "dropped": 0,
+    "hash": "b518a7bc505fa0c3",
+    "updated": "2026-10-07T05:54:51+00:00",
+    "last_bar": "2026-09-30"
+  },
+  "sh512400": {
+    "source": "tencent",
+    "rows": 800,
+    "dropped": 0,
+    "hash": "e2f19c0e96021e37",
+    "updated": "2026-10-07T05:54:52+00:00",
+    "last_bar": "2026-09-30"
+  },
+  "sh515220": {
+    "source": "tencent",
+    "rows": 800,
+    "dropped": 0,
+    "hash": "0f5a14ad54891d6c",
+    "updated": "2026-10-07T05:54:53+00:00",
+    "last_bar": "2026-09-30"
+  },
+  "sh512980": {
+    "source": "tencent",
+    "rows": 800,
+    "dropped": 0,
+    "hash": "126ba5d7cad1ad8a",
+    "updated": "2026-10-07T05:54:54+00:00",
+    "last_bar": "2026-09-30"
+  },
+  "sh561120": {
+    "source": "tencent",
+    "rows": 800,
+    "dropped": 0,
+    "hash": "edde62e190e096a7",
+    "updated": "2026-10-07T05:54:55+00:00",
+    "last_bar": "2026-09-30"
+  },
+  "sz159869": {
+    "source": "tencent",
+    "rows": 800,
+    "dropped": 0,
+    "hash": "780a2d8de2379966",
+    "updated": "2026-10-07T05:54:56+00:00",
+    "last_bar": "2026-09-30"
+  },
+  "sh515000": {
+    "source": "tencent",
+    "rows": 800,
+    "dropped": 0,
+    "hash": "c17e2cdc999105de",
+    "updated": "2026-10-07T05:54:57+00:00",
+    "last_bar": "2026-09-30"
+  },
+  "sh511010": {
+    "source": "tencent",
+    "rows": 800,
+    "dropped": 0,
+    "hash": "3d9edd239ed4e1ba",
+    "updated": "2026-10-07T05:54:58+00:00",
+    "last_bar": "2026-09-30"
+  },
+  "sh511260": {
+    "source": "tencent",
+    "rows": 800,
+    "dropped": 0,
+    "hash": "09fbdb8bba73d9fc",
+    "updated": "2026-10-07T05:54:59+00:00",
+    "last_bar": "2026-09-30"
+  },
+  "sh511380": {
+    "source": "tencent",
+    "rows": 800,
+    "dropped": 0,
+    "hash": "362254c1920abb9d",
+    "updated": "2026-10-07T05:55:00+00:00",
+    "last_bar": "2026-09-30"
+  },
+  "sh511180": {
+    "source": "tencent",
+    "rows": 800,
+    "dropped": 0,
+    "hash": "d8c19f346adb82d2",
+    "updated": "2026-10-07T05:55:01+00:00",
+    "last_bar": "2026-09-30"
+  },
+  "sz159980": {
+    "source": "tencent",
+    "rows": 800,
+    "dropped": 0,
+    "hash": "0dfd10d43165f0fe",
+    "updated": "2026-10-07T05:55:03+00:00",
+    "last_bar": "2026-09-30"
+  },
+  "sz159985": {
+    "source": "tencent",
+    "rows": 800,
+    "dropped": 0,
+    "hash": "3366ff4dfc094d12",
+    "updated": "2026-10-07T05:55:04+00:00",
+    "last_bar": "2026-09-30"
+  },
+  "sz159981": {
+    "source": "tencent",
+    "rows": 800,
+    "dropped": 0,
+    "hash": "c5ee552159fa8662",
+    "updated": "2026-10-07T05:55:05+00:00",
+    "last_bar": "2026-09-30"
+  },
+  "sh513500": {
+    "source": "tencent",
+    "rows": 800,
+    "dropped": 0,
+    "hash": "c9170dc6b00271d1",
+    "updated": "2026-10-07T05:55:08+00:00",
+    "last_bar": "2026-09-30"
+  },
+  "sh513180": {
+    "source": "tencent",
+    "rows": 800,
+    "dropped": 0,
+    "hash": "1ab75634ecc2ce4e",
+    "updated": "2026-10-07T05:55:09+00:00",
+    "last_bar": "2026-09-30"
+  },
+  "sh513520": {
+    "source": "tencent",
+    "rows": 800,
+    "dropped": 0,
+    "hash": "f6c258f7759873b4",
+    "updated": "2026-10-07T05:55:10+00:00",
+    "last_bar": "2026-09-30"
+  },
+  "sh513050": {
+    "source": "tencent",
+    "rows": 800,
+    "dropped": 0,
+    "hash": "6de769676bcc5426",
+    "updated": "2026-10-07T05:55:11+00:00",
+    "last_bar": "2026-09-30"
+  },
+  "sz159920": {
+    "source": "tencent",
+    "rows": 800,
+    "dropped": 0,
+    "hash": "f0e558e1ae6f2b69",
+    "updated": "2026-10-07T05:55:12+00:00",
+    "last_bar": "2026-09-30"
+  },
+  "sh508000": {
+    "source": "tencent",
+    "rows": 800,
+    "dropped": 0,
+    "hash": "b89f47edd9880f04",
+    "updated": "2026-10-07T05:55:13+00:00",
+    "last_bar": "2026-09-30"
+  },
+  "sz180101": {
+    "source": "tencent",
+    "rows": 800,
+    "dropped": 0,
+    "hash": "2e7fab1fd3d2019e",
+    "updated": "2026-10-07T05:55:14+00:00",
+    "last_bar": "2026-09-30"
+  }
+}

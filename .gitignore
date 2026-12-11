@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 测试与工具缓存
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# 运行产物（报告、日志、临时库）
+outputs/
+logs/
+*.log
+tmp_*.db
+
+# 本地抓取的原始行情（体积大、可由 providers 重新拉取）
+data/raw/
+
+# 环境与密钥
+.env
+.env.*
+*.pem
+*.key
+
+# 编辑器
+.vscode/
+.idea/
+.DS_Store

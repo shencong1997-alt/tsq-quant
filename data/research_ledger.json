@@ -1,0 +1,733 @@
+{
+ "trials": [
+  {
+   "seq": 1,
+   "ts": "2026-10-07T06:01:08+00:00",
+   "kind": "factor",
+   "name": "momentum_20",
+   "params": {
+    "horizon": 1
+   },
+   "window": null,
+   "sharpe": 0.00405517037596528,
+   "note": ""
+  },
+  {
+   "seq": 2,
+   "ts": "2026-10-07T06:01:09+00:00",
+   "kind": "factor",
+   "name": "momentum_60",
+   "params": {
+    "horizon": 1
+   },
+   "window": null,
+   "sharpe": -0.07053010015264141,
+   "note": ""
+  },
+  {
+   "seq": 3,
+   "ts": "2026-10-07T06:01:10+00:00",
+   "kind": "factor",
+   "name": "reversal_5",
+   "params": {
+    "horizon": 1
+   },
+   "window": null,
+   "sharpe": -0.005887962943632127,
+   "note": ""
+  },
+  {
+   "seq": 4,
+   "ts": "2026-10-07T06:01:11+00:00",
+   "kind": "factor",
+   "name": "momentum_neutral_60",
+   "params": {
+    "horizon": 1
+   },
+   "window": null,
+   "sharpe": 0.01563309249701903,
+   "note": ""
+  },
+  {
+   "seq": 5,
+   "ts": "2026-10-07T06:01:12+00:00",
+   "kind": "factor",
+   "name": "vol_60",
+   "params": {
+    "horizon": 1
+   },
+   "window": null,
+   "sharpe": -0.03911107053212028,
+   "note": ""
+  },
+  {
+   "seq": 6,
+   "ts": "2026-10-07T06:01:13+00:00",
+   "kind": "factor",
+   "name": "vol_20",
+   "params": {
+    "horizon": 1
+   },
+   "window": null,
+   "sharpe": -0.02024087952665649,
+   "note": ""
+  },
+  {
+   "seq": 7,
+   "ts": "2026-10-07T06:01:14+00:00",
+   "kind": "factor",
+   "name": "downside_vol_60",
+   "params": {
+    "horizon": 1
+   },
+   "window": null,
+   "sharpe": 0.08965960200532501,
+   "note": ""
+  },
+  {
+   "seq": 8,
+   "ts": "2026-10-07T06:01:15+00:00",
+   "kind": "factor",
+   "name": "vol_ratio",
+   "params": {
+    "horizon": 1
+   },
+   "window": null,
+   "sharpe": 0.04655306920907505,
+   "note": ""
+  },
+  {
+   "seq": 9,
+   "ts": "2026-10-07T06:01:16+00:00",
+   "kind": "factor",
+   "name": "amihud",
+   "params": {
+    "horizon": 1
+   },
+   "window": null,
+   "sharpe": 0.06395252446738184,
+   "note": ""
+  },
+  {
+   "seq": 10,
+   "ts": "2026-10-07T06:01:17+00:00",
+   "kind": "factor",
+   "name": "volume_ratio",
+   "params": {
+    "horizon": 1
+   },
+   "window": null,
+   "sharpe": -0.0001755081026084985,
+   "note": ""
+  },
+  {
+   "seq": 11,
+   "ts": "2026-10-07T06:01:18+00:00",
+   "kind": "factor",
+   "name": "close_position",
+   "params": {
+    "horizon": 1
+   },
+   "window": null,
+   "sharpe": 0.028075783110483664,
+   "note": ""
+  },
+  {
+   "seq": 12,
+   "ts": "2026-10-07T06:01:20+00:00",
+   "kind": "factor",
+   "name": "atr_ratio",
+   "params": {
+    "horizon": 1
+   },
+   "window": null,
+   "sharpe": -0.13319211197233227,
+   "note": ""
+  },
+  {
+   "seq": 13,
+   "ts": "2026-10-07T06:01:21+00:00",
+   "kind": "factor",
+   "name": "gap",
+   "params": {
+    "horizon": 1
+   },
+   "window": null,
+   "sharpe": 0.006931457902075205,
+   "note": ""
+  },
+  {
+   "seq": 14,
+   "ts": "2026-10-07T06:01:22+00:00",
+   "kind": "factor",
+   "name": "skew_20",
+   "params": {
+    "horizon": 1
+   },
+   "window": null,
+   "sharpe": -0.04823824522296171,
+   "note": ""
+  },
+  {
+   "seq": 15,
+   "ts": "2026-10-07T06:01:23+00:00",
+   "kind": "factor",
+   "name": "turnover_surge",
+   "params": {
+    "horizon": 1
+   },
+   "window": null,
+   "sharpe": 0.014696998179695279,
+   "note": ""
+  },
+  {
+   "seq": 16,
+   "ts": "2026-10-07T06:01:24+00:00",
+   "kind": "factor",
+   "name": "liquidity_trend",
+   "params": {
+    "horizon": 1
+   },
+   "window": null,
+   "sharpe": 0.031249123748514556,
+   "note": ""
+  },
+  {
+   "seq": 17,
+   "ts": "2026-10-07T06:01:25+00:00",
+   "kind": "backtest",
+   "name": "equal_weight",
+   "params": {
+    "topk": 3,
+    "lookback": 60,
+    "exclude_cross": false
+   },
+   "window": [
+    "2023-06-13",
+    "2026-09-30"
+   ],
+   "sharpe": 0.13848110937761846,
+   "note": ""
+  },
+  {
+   "seq": 18,
+   "ts": "2026-10-07T06:01:26+00:00",
+   "kind": "backtest",
+   "name": "minvol",
+   "params": {
+    "topk": 3,
+    "lookback": 60,
+    "exclude_cross": false
+   },
+   "window": [
+    "2023-06-13",
+    "2026-09-30"
+   ],
+   "sharpe": 0.08946616806127759,
+   "note": ""
+  },
+  {
+   "seq": 19,
+   "ts": "2026-10-07T06:01:26+00:00",
+   "kind": "backtest",
+   "name": "cross_section",
+   "params": {
+    "topk": 3,
+    "lookback": 60,
+    "exclude_cross": false
+   },
+   "window": [
+    "2023-06-13",
+    "2026-09-30"
+   ],
+   "sharpe": -0.9960623128408503,
+   "note": ""
+  },
+  {
+   "seq": 20,
+   "ts": "2026-10-21T16:02:59+00:00",
+   "kind": "factor",
+   "name": "momentum_20",
+   "params": {
+    "horizon": 1
+   },
+   "window": null,
+   "sharpe": 0.00405517037596528,
+   "note": ""
+  },
+  {
+   "seq": 21,
+   "ts": "2026-10-21T16:03:00+00:00",
+   "kind": "factor",
+   "name": "momentum_60",
+   "params": {
+    "horizon": 1
+   },
+   "window": null,
+   "sharpe": -0.07053010015264141,
+   "note": ""
+  },
+  {
+   "seq": 22,
+   "ts": "2026-10-21T16:03:01+00:00",
+   "kind": "factor",
+   "name": "reversal_5",
+   "params": {
+    "horizon": 1
+   },
+   "window": null,
+   "sharpe": -0.005887962943632127,
+   "note": ""
+  },
+  {
+   "seq": 23,
+   "ts": "2026-10-21T16:03:02+00:00",
+   "kind": "factor",
+   "name": "momentum_neutral_60",
+   "params": {
+    "horizon": 1
+   },
+   "window": null,
+   "sharpe": 0.01563309249701903,
+   "note": ""
+  },
+  {
+   "seq": 24,
+   "ts": "2026-10-21T16:03:03+00:00",
+   "kind": "factor",
+   "name": "vol_60",
+   "params": {
+    "horizon": 1
+   },
+   "window": null,
+   "sharpe": -0.03911107053212028,
+   "note": ""
+  },
+  {
+   "seq": 25,
+   "ts": "2026-10-21T16:03:04+00:00",
+   "kind": "factor",
+   "name": "vol_20",
+   "params": {
+    "horizon": 1
+   },
+   "window": null,
+   "sharpe": -0.02024087952665649,
+   "note": ""
+  },
+  {
+   "seq": 26,
+   "ts": "2026-10-21T16:03:05+00:00",
+   "kind": "factor",
+   "name": "downside_vol_60",
+   "params": {
+    "horizon": 1
+   },
+   "window": null,
+   "sharpe": 0.08965960200532501,
+   "note": ""
+  },
+  {
+   "seq": 27,
+   "ts": "2026-10-21T16:03:05+00:00",
+   "kind": "factor",
+   "name": "vol_ratio",
+   "params": {
+    "horizon": 1
+   },
+   "window": null,
+   "sharpe": 0.04655306920907505,
+   "note": ""
+  },
+  {
+   "seq": 28,
+   "ts": "2026-10-21T16:03:07+00:00",
+   "kind": "factor",
+   "name": "amihud",
+   "params": {
+    "horizon": 1
+   },
+   "window": null,
+   "sharpe": 0.06395252446738184,
+   "note": ""
+  },
+  {
+   "seq": 29,
+   "ts": "2026-10-21T16:03:08+00:00",
+   "kind": "factor",
+   "name": "volume_ratio",
+   "params": {
+    "horizon": 1
+   },
+   "window": null,
+   "sharpe": -0.0001755081026084985,
+   "note": ""
+  },
+  {
+   "seq": 30,
+   "ts": "2026-10-21T16:03:09+00:00",
+   "kind": "factor",
+   "name": "close_position",
+   "params": {
+    "horizon": 1
+   },
+   "window": null,
+   "sharpe": 0.028075783110483664,
+   "note": ""
+  },
+  {
+   "seq": 31,
+   "ts": "2026-10-21T16:03:10+00:00",
+   "kind": "factor",
+   "name": "atr_ratio",
+   "params": {
+    "horizon": 1
+   },
+   "window": null,
+   "sharpe": -0.13319211197233227,
+   "note": ""
+  },
+  {
+   "seq": 32,
+   "ts": "2026-10-21T16:03:11+00:00",
+   "kind": "factor",
+   "name": "gap",
+   "params": {
+    "horizon": 1
+   },
+   "window": null,
+   "sharpe": 0.006931457902075205,
+   "note": ""
+  },
+  {
+   "seq": 33,
+   "ts": "2026-10-21T16:03:12+00:00",
+   "kind": "factor",
+   "name": "skew_20",
+   "params": {
+    "horizon": 1
+   },
+   "window": null,
+   "sharpe": -0.04823824522296171,
+   "note": ""
+  },
+  {
+   "seq": 34,
+   "ts": "2026-10-21T16:03:13+00:00",
+   "kind": "factor",
+   "name": "turnover_surge",
+   "params": {
+    "horizon": 1
+   },
+   "window": null,
+   "sharpe": 0.014696998179695279,
+   "note": ""
+  },
+  {
+   "seq": 35,
+   "ts": "2026-10-21T16:03:14+00:00",
+   "kind": "factor",
+   "name": "liquidity_trend",
+   "params": {
+    "horizon": 1
+   },
+   "window": null,
+   "sharpe": 0.031249123748514556,
+   "note": ""
+  },
+  {
+   "seq": 36,
+   "ts": "2026-10-21T16:03:15+00:00",
+   "kind": "backtest",
+   "name": "equal_weight",
+   "params": {
+    "topk": 3,
+    "lookback": 60,
+    "exclude_cross": false
+   },
+   "window": [
+    "2023-06-13",
+    "2026-09-30"
+   ],
+   "sharpe": 0.13848110937762884,
+   "note": ""
+  },
+  {
+   "seq": 37,
+   "ts": "2026-10-21T16:03:16+00:00",
+   "kind": "backtest",
+   "name": "minvol",
+   "params": {
+    "topk": 3,
+    "lookback": 60,
+    "exclude_cross": false
+   },
+   "window": [
+    "2023-06-13",
+    "2026-09-30"
+   ],
+   "sharpe": 0.08946616806127944,
+   "note": ""
+  },
+  {
+   "seq": 38,
+   "ts": "2026-10-21T16:03:16+00:00",
+   "kind": "backtest",
+   "name": "cross_section",
+   "params": {
+    "topk": 3,
+    "lookback": 60,
+    "exclude_cross": false
+   },
+   "window": [
+    "2023-06-13",
+    "2026-09-30"
+   ],
+   "sharpe": -0.9916385654835776,
+   "note": ""
+  },
+  {
+   "seq": 39,
+   "ts": "2026-10-21T16:03:38+00:00",
+   "kind": "factor",
+   "name": "momentum_20",
+   "params": {
+    "horizon": 1
+   },
+   "window": null,
+   "sharpe": 0.00405517037596528,
+   "note": ""
+  },
+  {
+   "seq": 40,
+   "ts": "2026-10-21T16:03:39+00:00",
+   "kind": "factor",
+   "name": "momentum_60",
+   "params": {
+    "horizon": 1
+   },
+   "window": null,
+   "sharpe": -0.07053010015264141,
+   "note": ""
+  },
+  {
+   "seq": 41,
+   "ts": "2026-10-21T16:03:40+00:00",
+   "kind": "factor",
+   "name": "reversal_5",
+   "params": {
+    "horizon": 1
+   },
+   "window": null,
+   "sharpe": -0.005887962943632127,
+   "note": ""
+  },
+  {
+   "seq": 42,
+   "ts": "2026-10-21T16:03:41+00:00",
+   "kind": "factor",
+   "name": "momentum_neutral_60",
+   "params": {
+    "horizon": 1
+   },
+   "window": null,
+   "sharpe": 0.01563309249701903,
+   "note": ""
+  },
+  {
+   "seq": 43,
+   "ts": "2026-10-21T16:03:42+00:00",
+   "kind": "factor",
+   "name": "vol_60",
+   "params": {
+    "horizon": 1
+   },
+   "window": null,
+   "sharpe": -0.03911107053212028,
+   "note": ""
+  },
+  {
+   "seq": 44,
+   "ts": "2026-10-21T16:03:43+00:00",
+   "kind": "factor",
+   "name": "vol_20",
+   "params": {
+    "horizon": 1
+   },
+   "window": null,
+   "sharpe": -0.02024087952665649,
+   "note": ""
+  },
+  {
+   "seq": 45,
+   "ts": "2026-10-21T16:03:44+00:00",
+   "kind": "factor",
+   "name": "downside_vol_60",
+   "params": {
+    "horizon": 1
+   },
+   "window": null,
+   "sharpe": 0.08965960200532501,
+   "note": ""
+  },
+  {
+   "seq": 46,
+   "ts": "2026-10-21T16:03:45+00:00",
+   "kind": "factor",
+   "name": "vol_ratio",
+   "params": {
+    "horizon": 1
+   },
+   "window": null,
+   "sharpe": 0.04655306920907505,
+   "note": ""
+  },
+  {
+   "seq": 47,
+   "ts": "2026-10-21T16:03:46+00:00",
+   "kind": "factor",
+   "name": "amihud",
+   "params": {
+    "horizon": 1
+   },
+   "window": null,
+   "sharpe": 0.06395252446738184,
+   "note": ""
+  },
+  {
+   "seq": 48,
+   "ts": "2026-10-21T16:03:47+00:00",
+   "kind": "factor",
+   "name": "volume_ratio",
+   "params": {
+    "horizon": 1
+   },
+   "window": null,
+   "sharpe": -0.0001755081026084985,
+   "note": ""
+  },
+  {
+   "seq": 49,
+   "ts": "2026-10-21T16:03:47+00:00",
+   "kind": "factor",
+   "name": "close_position",
+   "params": {
+    "horizon": 1
+   },
+   "window": null,
+   "sharpe": 0.028075783110483664,
+   "note": ""
+  },
+  {
+   "seq": 50,
+   "ts": "2026-10-21T16:03:48+00:00",
+   "kind": "factor",
+   "name": "atr_ratio",
+   "params": {
+    "horizon": 1
+   },
+   "window": null,
+   "sharpe": -0.13319211197233227,
+   "note": ""
+  },
+  {
+   "seq": 51,
+   "ts": "2026-10-21T16:03:49+00:00",
+   "kind": "factor",
+   "name": "gap",
+   "params": {
+    "horizon": 1
+   },
+   "window": null,
+   "sharpe": 0.006931457902075205,
+   "note": ""
+  },
+  {
+   "seq": 52,
+   "ts": "2026-10-21T16:03:50+00:00",
+   "kind": "factor",
+   "name": "skew_20",
+   "params": {
+    "horizon": 1
+   },
+   "window": null,
+   "sharpe": -0.04823824522296171,
+   "note": ""
+  },
+  {
+   "seq": 53,
+   "ts": "2026-10-21T16:03:51+00:00",
+   "kind": "factor",
+   "name": "turnover_surge",
+   "params": {
+    "horizon": 1
+   },
+   "window": null,
+   "sharpe": 0.014696998179695279,
+   "note": ""
+  },
+  {
+   "seq": 54,
+   "ts": "2026-10-21T16:03:52+00:00",
+   "kind": "factor",
+   "name": "liquidity_trend",
+   "params": {
+    "horizon": 1
+   },
+   "window": null,
+   "sharpe": 0.031249123748514556,
+   "note": ""
+  },
+  {
+   "seq": 55,
+   "ts": "2026-10-21T16:03:54+00:00",
+   "kind": "backtest",
+   "name": "equal_weight",
+   "params": {
+    "topk": 3,
+    "lookback": 60,
+    "exclude_cross": false
+   },
+   "window": [
+    "2023-06-13",
+    "2026-09-30"
+   ],
+   "sharpe": 0.13848110937762556,
+   "note": ""
+  },
+  {
+   "seq": 56,
+   "ts": "2026-10-21T16:03:55+00:00",
+   "kind": "backtest",
+   "name": "minvol",
+   "params": {
+    "topk": 3,
+    "lookback": 60,
+    "exclude_cross": false
+   },
+   "window": [
+    "2023-06-13",
+    "2026-09-30"
+   ],
+   "sharpe": 0.08946616806127944,
+   "note": ""
+  },
+  {
+   "seq": 57,
+   "ts": "2026-10-21T16:03:55+00:00",
+   "kind": "backtest",
+   "name": "cross_section",
+   "params": {
+    "topk": 3,
+    "lookback": 60,
+    "exclude_cross": false
+   },
+   "window": [
+    "2023-06-13",
+    "2026-09-30"
+   ],
+   "sharpe": -1.0023263695860305,
+   "note": ""
+  }
+ ]
+}

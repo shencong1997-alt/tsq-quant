@@ -1,0 +1,30 @@
+[project]
+name = "tsq"
+version = "0.1.0"
+description = "TSQ free-data layer: multi-source failover for A-share / ETF"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+
+dependencies = [
+    "pandas>=2.0",
+    "numpy>=1.26",
+    "pyarrow>=14",
+    "scipy>=1.11",            # PSR/DSR/正交化的分位数与统计
+    # 以下为可选增强, 缺失时自动降级而非崩溃
+    "chinesecalendar>=1.10",   # 交易日口径(非必需, 缺失时退化为工作日近似)
+]
+
+[project.optional-dependencies]
+extra-sources = ["akshare", "baostock"]   # 功能补充源, 非主链依赖
+dev = ["pytest", "ruff"]
+
+# ---------------------------------------------------------------------------
+# License 禁止清单 —— 这是 v2.0 §4.9 合规双台账的自动化部分。
+# 上述依赖全部为 MIT / BSD / Apache 系; 上线前例行跑:
+#     uv export --format cyclonedx > sbom.json
+# 并断言下列前缀一个都不出现。
+#
+#   禁止: GPL-*, AGPL-*, LGPL-*, BSL / Business Source, 任何"非商用"条款
+#   特别提醒: kernc/backtesting.py 是 AGPL-3.0, 只能作为**外部独立进程**
+#             做结果比对, 不得把源码引入本仓库。
+# ---------------------------------------------------------------------------
